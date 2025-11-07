@@ -1,0 +1,12 @@
+1,Saatleri Ayarlama Enstitusu,Ahmet Hamdi Tanpinar,Modern Roman,1961,8
+2,Tutunamayanlar,Oguz Atay,Postmodern Roman,1971,10
+3,Sinekli Bakkal,Halide Edip Adivar,Toplumsal Roman,1936,7
+4,Bir Adam Yaratmak,Necip Fazil Kisakurek,Tiyatro/Dram,1937,10
+5,Hikayeler,Sait Faik Abasiyanik,Oyku,1940,9
+6,Ben Ruhi Bey Nasilim,Edip Cansever,Siir,1976,5
+7,Safahat,Mehmet Akif Ersoy,Siir,1924,7
+8,Yaban,Yakup Kadri Karaosmanoglu,Milli Mucadele Romani,1932,9
+9,Anayurt Oteli,Yusuf Atilgan,Psikolojik Roman,1973,2
+10,Suskunlar,Ihsan Oktay Anar,Felsefi/Fanatastik Roman,2007,3
+11,Tutun Zamani,Yasar Kemal,Toplumsal Gercekci Roman,1950,1
+12,Istanbul Hatiralar ve Sehir,Orhan Pamuk,Deneme/Ani,2003,1

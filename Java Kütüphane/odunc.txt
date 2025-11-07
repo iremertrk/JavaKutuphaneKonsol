@@ -1,0 +1,6 @@
+1,Kitap ID:2,Üye ID:1,Ödünç Tarihi: 2025-05-29,İade Tarihi: 2025-06-13,İade Edildi Mi? : true
+2,Kitap ID:12,Üye ID:10,Ödünç Tarihi: 2025-05-29,İade Tarihi: 2025-06-13,İade Edildi Mi? : true
+3,Kitap ID:7,Üye ID:7,Ödünç Tarihi: 2025-05-29,İade Tarihi: 2025-06-13,İade Edildi Mi? : false
+4,Kitap ID:8,Üye ID:7,Ödünç Tarihi: 2025-05-29,İade Tarihi: 2025-06-13,İade Edildi Mi? : false
+5,Kitap ID:5,Üye ID:5,Ödünç Tarihi: 2025-05-29,İade Tarihi: 2025-06-13,İade Edildi Mi? : false
+6,Kitap ID:12,Üye ID:5,Ödünç Tarihi: 2025-05-29,İade Tarihi: 2025-06-13,İade Edildi Mi? : true
